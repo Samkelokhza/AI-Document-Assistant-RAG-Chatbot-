@@ -1,0 +1,24 @@
+# Virtual environment (huge, machine-specific)
+venv/
+.venv/
+
+# Secret API keys
+.env
+
+# Local vector database (generated when you index PDFs)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit local settings
+.streamlit/
+
+# VS Code settings
+.vscode/
+
+# OS junk files
+.DS_Store
+Thumbs.db
