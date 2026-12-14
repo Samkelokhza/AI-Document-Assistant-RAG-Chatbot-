@@ -1,0 +1,12 @@
+streamlit
+openai
+langchain
+langchain-openai
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+chromadb
+pypdf
+python-dotenv
+tiktoken
